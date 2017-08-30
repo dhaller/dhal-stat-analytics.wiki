@@ -13,8 +13,18 @@ Welcome to the dhal-stat-analytics wiki!
     OUT: pyspark.sql.types.Row
 
 ### Data Frame
+### Create 
+    df1 = sqlContext.createDataFrame([employee1,employee2])
 
 ## Show data
+### Schema
+    display(department1)
+### Print
+    print(department1)
+### Data Frame: print
+    df1.show()
+### Data Frame: Force computation and print
+    df1.collect()
 
 ## SQL
     sqlContext = SQLContext(sc)
