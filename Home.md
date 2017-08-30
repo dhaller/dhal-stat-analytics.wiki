@@ -15,6 +15,8 @@ Welcome to the dhal-stat-analytics wiki!
 ### Data Frame
 ### Create 
     df1 = sqlContext.createDataFrame([employee1,employee2])
+    type(df1)
+    OUT: pyspark.sql.dataframe.DataFrame
 
 ## Show data
 ### Schema
