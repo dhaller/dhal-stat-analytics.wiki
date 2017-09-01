@@ -29,4 +29,5 @@ Welcome to the dhal-stat-analytics wiki!
     df1.collect()
 
 ## SQL
+    from pyspark.sql import *
     sqlContext = SQLContext(sc)
